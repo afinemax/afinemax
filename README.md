@@ -31,7 +31,7 @@ nelson mandela speach http://www.mandela.gov.za/mandela_speeches/1993/930821_jew
 <!-- ..........~*~*~*~*~*~*~*~........... -->
 
 # Astronomy Is Looking Up! 🧙‍♂️🐚📡💫 
-## Radio Astronomer | Fast Radio Bursts (FRBs) | CHIME/FRB
+## Radio Astronomer | Data Science | Fast Radio Bursts (FRBs) | CHIME/FRB
 
 <a href="https://afinemax.github.io/afinemax1/afinemax_resume.pdf" target="_blank">Academic Resume</a> | <a href="https://afinemax.github.io/afinemax1/afinemax_industry.pdf" target="_blank">Industry Resume</a> | [Personal Website](https://afinemax.github.io/afinemax1/) | [Reference Sheets](https://github.com/afinemax/reference_sheets/tree/master) |  **U.S. and Canadian Citizen** <br>
 
