@@ -33,7 +33,7 @@ nelson mandela speach http://www.mandela.gov.za/mandela_speeches/1993/930821_jew
 # Astronomy Is Looking Up! 🧙‍♂️🐚📡💫 
 ## Radio Astronomer | Data Science | Fast Radio Bursts (FRBs) | CHIME/FRB
 
-<a href="https://afinemax.github.io/afinemax1/afinemax_resume.pdf" target="_blank">Academic Resume</a> | <a href="https://afinemax.github.io/afinemax1/afinemax_industry.pdf" target="_blank">Industry Resume</a> | [Personal Website](https://afinemax.github.io/afinemax1/) | [Reference Sheets](https://github.com/afinemax/reference_sheets/tree/master) |  **U.S. and Canadian Citizen** <br>
+<a href="https://afinemax.github.io/afinemax1/afinemax_resume.pdf" target="_blank">Academic Resume</a> | <a href="https://afinemax.github.io/afinemax1/afinemax_industry.pdf" target="_blank">Industry Resume</a> | [Personal Website](https://afinemax.github.io/afinemax1/) | [Reference Sheets](https://github.com/afinemax/reference_sheets/tree/master) | [Scientific Visualizations](https://github.com/afinemax/afinevisuals) |  **U.S. and Canadian Citizen** <br>
 
 
 ### About Me:
@@ -47,7 +47,8 @@ detection system using the 25-meter Dwingeloo Radio Telescope. Before that, I ea
 
 My research centers on Fast Radio Bursts (FRBs) - both detecting them and using them as tools to probe the universe. I’m broadly interested in radio transients, pulsars, scintillation, cosmic magnetism, observational cosmology, and polarization, as well as the instrumentation, methods and software that make cutting-edge radio astronomy possible.
 
-I also maintain a climate change bot on Bluesky that posts daily updates of North Atlantic sea surface temperatures and Antarctic sea ice extent [Bluesky link](https://bsky.app/profile/climate-change-bot.bsky.social).
+I also maintain a climate change bot on Bluesky that posts daily updates of North Atlantic sea surface temperatures and Antarctic sea ice extent [Bluesky link](https://bsky.app/profile/climate-change-bot.bsky.social). I further enjoy making [Scientific Visualizations](https://github.com/afinemax/afinevisuals)
+using `manim` -- the 3Blue1Brown `python` package. 
 
 Outside of research, I enjoy [reading](https://github.com/afinemax/afinemax_library), exploring new cafés in search of the perfect latte, tinkering with Raspberry Pis, and throwing a frisbee. Come join my [Minecraft server](https://afinemax.github.io/mc_server_website/), which I host on my Raspberry Pi.
 
